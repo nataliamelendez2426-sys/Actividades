@@ -1,0 +1,16 @@
+<div class="dashboard">
+  <aside class="menu section-menu">
+    <h2>Mi Billetera</h2>
+    <nav >
+      <a href="#" class="nav-link" (click)="cambioVista('ingresos'); $event.preventDefault()">Ingresos</a> 
+      <a href="#" class="nav-link" (click)="cambioVista('gastos'); $event.preventDefault()">Gastos</a> 
+      <a href="#" class="nav-link" (click)="cambioVista('balance'); $event.preventDefault()">Balance</a> 
+      </nav>
+  </aside>
+
+  <main class="contenido">
+    <app-ingresos *ngIf="vista === 'ingresos'"></app-ingresos>
+    <app-gastos *ngIf="vista === 'gastos'"></app-gastos>
+    <app-balance *ngIf="vista === 'balance'"></app-balance>
+  </main>
+</div>

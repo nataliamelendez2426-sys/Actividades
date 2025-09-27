@@ -1,0 +1,20 @@
+<div class="container">
+  <div class="card">
+    <h2>Ingresos</h2>
+    <div class="input">
+      <input type="number" [(ngModel)]="nuevaCantidad" placeholder="Cantidad" />
+      <button (click)="agregarIngreso()">Agregar</button>
+    </div>
+
+    <ul *ngIf="ingresos.length > 0; else sinIngresos">
+      <li *ngFor="let ingreso of ingresos">
+        ${{ ingreso.cantidad }} 
+      </li>
+    </ul>
+    <ng-template #sinIngresos><p>No hay ingresos registrados.</p></ng-template>
+
+    <div class="total">
+      Total ingresos: ${{ totalIngresos | number:'1.2-2' }}
+    </div>
+  </div>
+</div>

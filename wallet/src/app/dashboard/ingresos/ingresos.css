@@ -1,0 +1,61 @@
+/* Usa el estilo que te pasé antes para ingresos */
+.container {
+  max-width: 400px;
+  margin: 60px auto 30px auto;
+  padding: 8px;
+}
+.card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 15px;
+  margin: 40px auto 20px auto;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.12);
+}
+h2 {
+  margin-bottom: 15px;
+  color: #751CD9;
+}
+.input {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+input[type="number"] {
+  flex-grow: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+button {
+  background-color: #751CD9;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+button:hover {
+  background-color: #5a0eb9;
+}
+ul {
+  list-style: none;
+  padding-left: 0;
+}
+li {
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+  font-weight: 600;
+}
+.total {
+  margin-top: 15px;
+  font-weight: 700;
+  font-size: 1.1rem;
+  text-align: right;
+}

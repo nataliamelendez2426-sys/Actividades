@@ -1,0 +1,42 @@
+<div class="auth-overlay">
+  <div class="auth-card">
+    <h5>Iniciar Sesión</h5>
+
+    <form #form="ngForm" (ngSubmit)="onSubmit(form)">
+      
+      <div>
+        <label for="email">Email:</label>
+        <input
+          type="text"
+          id="email"
+          name="email"
+          [(ngModel)]="email"
+          required
+          #emailInput="ngModel"
+          class="auth-input"
+        />
+        <div *ngIf="emailError" class="alert-danger">{{ emailError }}</div>
+      </div>
+
+     
+      <div style="margin-top: 1rem;">
+        <label for="password">Password:</label>
+        <input
+          type="password"
+          id="password"
+          name="password"
+          [(ngModel)]="password"
+          required
+          #passwordInput="ngModel"
+          class="auth-input"
+        />
+        <div *ngIf="passwordError" class="alert-danger">{{ passwordError }}</div>
+      </div>
+
+   
+      <div style="margin-top: 2rem;">
+        <button type="submit" (click)="iniciarSesion()"class="auth-btn btn btn-success w-100">Login</button>
+      </div>
+    </form>
+  </div>
+</div>

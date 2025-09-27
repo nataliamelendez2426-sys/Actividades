@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trendy</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+<body>
+
+  
+  <nav class="navbar navbar-expand-lg fixed-top bg-light shadow-sm">
+    <div class="container-fluid px-4">
+      <a class="navbar-brand fw-bold" href="#">TRENDY</a>
+      <div class="collapse navbar-collapse" id="navbarMain">
+        <div class="search-container mx-auto d-none d-md-block">
+          <input class="form-control" type="search" placeholder="¿Qué estás buscando hoy?" aria-label="Buscar" id="searchInput">
+        </div>
+        <i class="bi bi-person-circle" style="font-size: 30px;"></i>
+      </div>
+
+    </div>
+     
+
+  </nav>
+
+ 
+ <div class="instagram-post">
+  <div class="post-header">
+    <img src="https://cdn-icons-png.flaticon.com/512/5550/5550463.png" alt="Avatar" class="avatar">
+    <span class="username">Belleza extrema</span>
+  </div>
+
+  <div class="post-image">
+    <img src="https://ateneaprofesional.com/cdn/shop/files/1FOTO-PRODUCTO-10.webp?v=1743915999&width=2250" alt="Foto del post">
+  </div>
+
+  <div class="post-actions">
+    <button (click)="toggleLike1()" i class="like-button">
+    <i class="bi bi-heart" [class.text-danger]="liked1"></i>
+    </button>
+
+    <i class="bi bi-chat"></i>
+    <i class="bi bi-send"></i>
+  </div>
+
+  <div class="post-likes">
+    <p>likes <span>{{ contador1 }}</span></p>
+  </div>
+
+  <div class="post-caption">
+    <span class="username">Belleza extrema</span>  
+    Amo estos labiales lo mejor que me paso en la vida!!
+  </div>
+
+  <div class="post-comments">
+    <span class="username">Nataa</span> ¡Que lindos! Donde los compraste?
+  </div>
+
+  <div class="post-comment-input">
+    <input type="text" placeholder="Agrega un comentario...">
+    <button>Publicar</button>
+  </div>
+</div>
+
+ <div class="instagram-post">
+  <div class="post-header">
+    <img src="https://cdn-icons-png.flaticon.com/512/5550/5550463.png" alt="Avatar" class="avatar">
+    <span class="username">Dulce tentacion</span>
+  </div>
+
+  <div class="post-image">
+    <img src="https://montoccosmetictools.com/cdn/shop/files/APLICACION.jpg?v=1756391805&width=1200" alt="Foto del post">
+  </div>
+
+  <div class="post-actions">
+    <button (click)="toggleLike2()" class="like-button">
+    <i class="bi bi-heart" [class.text-danger]="liked2"></i>
+    </button>
+
+    <i class="bi bi-chat"></i>
+    <i class="bi bi-send"></i>
+  </div>
+
+  <div class="post-likes">
+    <p>likes <span>{{ contador2 }}</span></p>
+  </div>
+
+  <div class="post-caption">
+    <span class="username">Dulce tentacion</span>  
+    AMEEEEEEEE este iluminador!!
+  </div>
+
+  <div class="post-comments">
+    <span class="username">Nataa</span> ¡Que lindos! Donde los compraste?
+  </div>
+
+  <div class="post-comment-input">
+    <input type="text" placeholder="Agrega un comentario...">
+    <button>Publicar</button>
+  </div>
+</div>
+ 
+</body>
+</html>
+

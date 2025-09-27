@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Food Tracker</title>
+<link rel="stylesheet" href="css/estiloingreso.css">
+
+</head>
+<body>
+<div class="container">
+<header>
+<nav class="nav-links">
+<a href="#" class="nav-link" data-content="inicio">INICIO</a>
+<a href="#" class="nav-link" data-content="servicios">SERVICIOS</a>
+<a href="#" class="nav-link" data-content="pedidos">PEDIDOS</a>
+<a href="#" class="nav-link" data-content="facturar">FACTURAR</a>
+</nav>
+  <div class="logo">
+      <img src="img/logo (2).png" alt="Food Tracker Logo">
+    </div>
+</header>
+<div class="container1">
+<aside class="sidebar">
+<div class="container2">SERVICIOS</div>
+<nav class="menu">
+<a href="#" class="menu-link " data-content="restaurante">RESTAURANTE <span class="arrow">-></span></a>
+<a href="#" class="menu-link" data-content="bar">BAR <span class="arrow">-></span></a>
+<a href="#" class="menu-link" data-content="eventos">EVENTOS <span class="arrow">-></span></a>
+<a href="#" class="menu-link" data-content="contactenos">CONTÁCTENOS <span class="arrow">-></span></a>
+</nav>
+</aside>
+<main class="conttainer4">
+<section id="inicio-container" class="container-seccion">
+<h1>Bienvenido a Food Tracker</h1>
+<br><br>
+<p>La mejor experiencia gastronómica para ti.</p>
+<img src="img/gastronomia.png" alt="Imagen de bienvenida" style="max-width: 300px;">
+<br><br><br><br><br><br><br><br><br><br><br><br>
+</section>
+<section id="servicios-container" class="container-seccion" style="display: none;">
+
+<h1>Nuestros Servicios</h1>
+<p>Explora las deliciosas opciones que Food Tracker tiene para ti.</p>
+<div class="services-container">
+    <div class="service-card">
+        <img src="img/tacos.png" alt="tacos" class="imagenes-card">
+        <div class="service-content">
+            <h3>Tacos Deliciosos!</h3>
+            <p>Cuando tu cuerpo te pide comida, dásela.</p>
+            <a href="#" class="service-btn">Ver Más</a>
+        </div>
+    </div>
+    <div class="service-card">
+        <img src="img/bebida.png" alt="Postre" class="imagenes-card">
+        <div class="service-content">
+            <h3>Postre Deliciosos!</h3>
+            <p>los sabores tradicionales se reinventan con arte. Prueba creaciones únicas como este postre.</p>
+            <a href="#" class="service-btn">Ver Más</a>
+        </div>
+    </div>
+    <div class="service-card">
+        <img src="img/comida.png" alt="Chicharrones" class="imagenes-card">
+        <div class="service-content">
+            <h3>Chicharrones Deliciosos!</h3>
+            <p>más adictivo que el chisme de la vecina.</p>
+            <a href="#" class="service-btn">Ver Más</a>
+        </div>
+    </div>
+</div>
+</section>
+<section id="pedidos-container" class="container-seccion" style="display: none;">
+<h1>Mis Pedidos</h1>
+<br><br>
+<p>Revisa el estado de tus pedidos recientes.</p>
+<div class="pedidos-area">
+    <div class="pedidos-header">
+        <h2>Historial de Pedidos</h2>
+        <button class="nuevo-pedido-btn">+ Nuevo Pedido</button>
+    </div>
+    <table class="tabla-pedidos">
+        <thead>
+    <tr>
+      <th scope="col">#</th>
+      <th scope="col">Fecha</th>
+      <th scope="col">Estado</th>
+      <th scope="col">Total</th>
+      <th scope="col">Detalles</th>
+    </tr>
+    </tr>
+  </thead>
+        <tbody>
+            <tr>
+                <td>#12345</td>
+                <td>2025-08-15</td>
+                <td class="Entregado">Entregado</td>
+                <td>$50.00</td>
+                <td><a href="#">Ver</a></td>
+            </tr>
+            <tr>
+                <td>#12346</td>
+                <td>2025-08-14</td>
+                <td class="Pendiente">En progreso</td>
+                <td>$75.50</td>
+                <td><a href="#">Rastrear</a></td>
+            </tr>
+            <tr>
+                <td>#12347</td>
+                <td>2025-08-13</td>
+                <td class="Entregado">Entregado</td>
+                <td>$120.00</td>
+                <td><a href="#">Ver</a></td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+<br><br>
+
+
+</section>
+<section id="facturar-container" class="container-seccion" style="display: none;">
+<h1>Facturación</h1>
+<br><br><br><br>
+
+<div class="facturar-area">
+    <div class="facturar-container">
+        <h2>Historial de Facturas</h2>
+        <button class="nuevo-facturar-btn">+ Nueva Factura</button>
+    </div>
+    <table class="tabla-facturar">
+        <thead>
+            <tr>
+                <th>N° de Factura</th>
+                <th>Fecha</th>
+                <th>Estado</th>
+                <th>Total</th>
+                <th>Acciones</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>#001A</td>
+                <td>2025-08-15</td>
+                <td class="pagado">Pagada</td>
+                <td>$50.00</td>
+                <td><a href="#">Ver</a></td>
+            </tr>
+            <tr>
+                <td>#002B</td>
+                <td>2025-08-14</td>
+                <td class="pendiente">Pendiente</td>
+                <td>$75.50</td>
+                <td><a href="#">Pagar ahora</a></td>
+            </tr>
+            <tr>
+                <td>#003C</td>
+                <td>2025-08-13</td>
+                <td class="pagado">Pagada</td>
+                <td>$120.00</td>
+                <td><a href="#">Ver</a></td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+</section>
+
+<section id="restaurante-container" class="container-seccion" style="display: block;">
+<h1>Restaurante </h1>
+<br><br>
+<p>Descubre el menú del día y los platos más populares. ¡Haz tu reserva ahora!</p>
+<br><br>
+<img src="img/restaurante.png" alt="Imagen del restaurante" style="max-width: 400px;">
+</section>
+<section id="bar-container" class="container-seccion" style="display: none;">
+<h1>Bar </h1>
+<br><br>
+<p>Nuestra amplia carta de cócteles, vinos y bebidas para refrescarte.</p>
+<br><br>
+<img src="img/bar.png" alt="Imagen del bar" style="max-width: 400px;">
+</section>
+<section id="eventos-container" class="container-seccion" style="display: none;">
+<h1>Eventos </h1>
+<br><br>
+<p>Organizamos tus eventos especiales. Contáctanos para más información.</p>
+<br><br>
+<img src="img/eventos.png" alt="Imagen de eventos/decoración" style="max-width: 400px;">
+</section>
+<section id="contactenos-container" class="container-seccion" style="display: none;">
+<h1>Contáctenos </h1>
+<br><br>
+<p>Estamos aquí para ayudarte. Escríbenos o llámanos.</p>
+<p>Nuestro número de contacto es: <strong>+123 456 7890</strong></p>
+
+</section>
+</main>
+</div>
+</div>
+ <script src="js/ingreso.js"></script>
+</body>
+</html>

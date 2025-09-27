@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Código de Verificación - PayCad</title>
+  <link rel="stylesheet" href="css/codigo.css">
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <div class="hombre">
+        <img src="img/imagenhombre.png" alt="imagen hombre" />
+      </div>
+
+      <h2>Hola <span id="usuarioNombre"></span>!</h2>
+      <p class="subtitulo">Digite el Código de verificación</p>
+
+      <div class="codigo-inputs">
+        <input type="text" maxlength="1">
+        <input type="text" maxlength="1">
+        <input type="text" maxlength="1">
+        <input type="text" maxlength="1">
+        <input type="text" maxlength="1">
+        <input type="text" maxlength="1">
+      </div>
+
+      <p id="mensajeVerificacion" class="mensaje"></p>
+      
+      <button class="boton">Siguiente</button>
+      <p class="nuevo-codigo"><a href="verificacion.html">Obtener nuevo Código</a></p>
+    </div>
+  </div>
+  <script src="js/digite.js"></script>
+</body>
+</html>
